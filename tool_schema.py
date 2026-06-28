@@ -6,7 +6,7 @@ tools = [
             "description" : "Adds two integers.",
             "parameters" : {
                 "type" : "object",
-                "propertis" : {
+                "properties" : {  
                     "a" : {
                         "type" : "integer"
                     },
